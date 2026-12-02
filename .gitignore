@@ -1,0 +1,3 @@
+rmai
+*.env
+!deploy/config.env.example

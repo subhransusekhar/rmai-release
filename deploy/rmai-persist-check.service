@@ -1,0 +1,6 @@
+[Unit]
+Description=rmai: check for a staged firmware update
+
+[Service]
+Type=oneshot
+ExecStart=/home/root/rmai/persist.sh
