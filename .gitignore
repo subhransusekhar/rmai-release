@@ -1,3 +1,5 @@
 rmai
 *.env
 !deploy/config.env.example
+rmai-arm64
+rmai.sha256
